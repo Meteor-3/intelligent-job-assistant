@@ -1,0 +1,222 @@
+[
+  {
+    "id": "technology-realistic-yunge-ai-application-engineer",
+    "category": "technology",
+    "title": "AI应用工程师（Python/React）",
+    "company": "广州云阁科技有限公司",
+    "location": "广东省广州市",
+    "description": "围绕企业级智能应用场景，负责 AI Agent、知识库问答和前后端联调落地。",
+    "required_skills": ["Python", "React", "FastAPI", "Flask", "LLM", "RAG"],
+    "preferred_skills": ["React", "Agent 开发", "Prompt Engineering"],
+    "experience_range": { "min_years": 1, "max_years": 3 },
+    "education_level": "bachelor",
+    "salary_min": 25000,
+    "salary_max": 50000,
+    "typical_responsibilities": [
+      "负责 AI Agent 场景的功能实现与联调",
+      "建设知识库问答与检索增强链路",
+      "配合产品与后端完成业务流程落地"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-svw-java-engineer",
+    "category": "technology",
+    "title": "Java开发工程师",
+    "company": "深圳市斯维尔科技股份有限公司",
+    "location": "广东省深圳市",
+    "description": "负责建筑数字化相关业务系统的服务端开发与接口设计。",
+    "required_skills": ["Java", "Spring Boot", "Spring Cloud", "MySQL", "Redis", "Kafka"],
+    "preferred_skills": ["Oracle", "SQL Server"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "education_level": "bachelor",
+    "salary_min": 15000,
+    "salary_max": 25000,
+    "typical_responsibilities": [
+      "承担后端模块开发与接口联调",
+      "参与数据库设计与性能优化",
+      "支持微服务架构下的业务迭代"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-svw-cpp-engineer",
+    "category": "technology",
+    "title": "C++开发工程师",
+    "company": "深圳市斯维尔科技股份有限公司",
+    "location": "广东省深圳市",
+    "description": "参与桌面端与核心引擎能力开发，负责模块设计、编码和测试。",
+    "required_skills": ["C++", "STL", "多线程", "数据结构", "算法"],
+    "preferred_skills": ["Qt", "Windows 开发"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "education_level": "bachelor",
+    "salary_min": 15000,
+    "salary_max": 25000,
+    "typical_responsibilities": [
+      "完成核心模块的设计与编码",
+      "参与代码评审和单元测试",
+      "定位并解决线上复杂问题"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-reactnative-engineer",
+    "category": "technology",
+    "title": "ReactNative开发工程师",
+    "company": "深圳来星网络科技有限公司",
+    "location": "广东省深圳市",
+    "description": "负责移动端和多端应用开发，推进交互体验与性能优化。",
+    "required_skills": ["ReactNative", "JavaScript", "TypeScript", "移动端调试"],
+    "preferred_skills": ["iOS", "Android", "性能优化"],
+    "experience_range": { "min_years": 1, "max_years": 3 },
+    "education_level": "bachelor",
+    "salary_min": 12000,
+    "salary_max": 22000,
+    "typical_responsibilities": [
+      "开发 iOS/Android 双端业务页面",
+      "推动跨端组件复用和交互优化",
+      "参与 code review 与质量改进"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-opsdev-engineer",
+    "category": "technology",
+    "title": "运维开发工程师",
+    "company": "上海巨耕信息技术有限公司",
+    "location": "上海市青浦区",
+    "description": "负责持续交付、发布管理和运维自动化平台建设。",
+    "required_skills": ["Linux", "CI/CD", "Docker", "Python", "Shell"],
+    "preferred_skills": ["Kubernetes", "DevOps", "监控告警"],
+    "experience_range": { "min_years": 2, "max_years": 5 },
+    "education_level": "bachelor",
+    "salary_min": 18000,
+    "salary_max": 30000,
+    "typical_responsibilities": [
+      "建设自动化发布与回滚流程",
+      "优化制品管理与环境治理",
+      "推动故障排查和稳定性改进"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-logistics-implementation-engineer",
+    "category": "technology",
+    "title": "物流自动化软件实施工程师",
+    "company": "永恒力叉车（上海）有限公司",
+    "location": "上海市闵行区",
+    "description": "负责物流自动化软件系统的部署、调试与现场交付。",
+    "required_skills": ["WMS", "WCS", "软件实施", "SQL", "接口联调"],
+    "preferred_skills": ["RCS", "现场交付", "工业软件"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "education_level": "bachelor",
+    "salary_min": 12000,
+    "salary_max": 22000,
+    "typical_responsibilities": [
+      "完成软件部署、调试与验收",
+      "协调软硬件联调和问题定位",
+      "支持客户现场交付与培训"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-bigdata-engineer",
+    "category": "technology",
+    "title": "大数据工程师",
+    "company": "杭州胜润科技发展有限公司",
+    "location": "浙江省杭州市",
+    "description": "参与数据平台建设，负责数据采集、清洗和分析支持。",
+    "required_skills": ["SQL", "Python", "Java", "ETL", "数据仓库"],
+    "preferred_skills": ["Spark", "Hive", "Flink"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "education_level": "bachelor",
+    "salary_min": 12000,
+    "salary_max": 20000,
+    "typical_responsibilities": [
+      "建设和维护数据采集链路",
+      "支持数据清洗、建模和分析",
+      "配合业务完成数据需求交付"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-web-frontend-engineer",
+    "category": "technology",
+    "title": "Web前端工程师",
+    "company": "杭州胜润科技发展有限公司",
+    "location": "浙江省杭州市",
+    "description": "负责业务后台和 Web 应用前端开发，关注性能与交互体验。",
+    "required_skills": ["HTML", "CSS", "JavaScript", "Vue", "前后端联调"],
+    "preferred_skills": ["TypeScript", "工程化", "性能优化"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "education_level": "bachelor",
+    "salary_min": 12000,
+    "salary_max": 20000,
+    "typical_responsibilities": [
+      "实现业务页面与通用组件",
+      "参与前端工程化与质量规范建设",
+      "优化页面性能和体验"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-qa-engineer-hangzhou",
+    "category": "technology",
+    "title": "软件测试工程师",
+    "company": "杭州胜润科技发展有限公司",
+    "location": "浙江省杭州市",
+    "description": "负责功能测试、回归测试和测试报告输出，保障交付质量。",
+    "required_skills": ["测试用例设计", "接口测试", "Bug 管理", "回归测试"],
+    "preferred_skills": ["自动化测试", "Python", "性能测试"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "education_level": "bachelor",
+    "salary_min": 10000,
+    "salary_max": 18000,
+    "typical_responsibilities": [
+      "编写并维护测试用例",
+      "执行功能与回归测试",
+      "输出测试报告和问题跟踪"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  },
+  {
+    "id": "technology-realistic-python-junior-engineer",
+    "category": "technology",
+    "title": "Python初级开发工程师",
+    "company": "成都德杉科技有限公司",
+    "location": "四川省成都市",
+    "description": "参与 Python 服务开发和基础接口设计，实现初级业务模块。",
+    "required_skills": ["Python", "接口设计", "数据结构", "算法"],
+    "preferred_skills": ["C++", "MySQL"],
+    "experience_range": { "min_years": 0, "max_years": 2 },
+    "education_level": "bachelor",
+    "salary_min": 8000,
+    "salary_max": 15000,
+    "typical_responsibilities": [
+      "参与后端模块开发与联调",
+      "编写基础接口与单元测试",
+      "配合高级工程师完成需求拆解与实现"
+    ],
+    "source_name": "国家大学生就业服务平台",
+    "source_url": "https://www.ncss.cn/student/jobs/index.html",
+    "is_realistic": true
+  }
+]

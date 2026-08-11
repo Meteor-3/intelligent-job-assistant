@@ -1,0 +1,273 @@
+{
+  "version": "0.1.0",
+  "category": "finance",
+  "category_name": "财务会计",
+  "total_skills": 53,
+  "skills": [
+    {
+      "name": "财务报表分析",
+      "synonyms": ["财务分析", "报表分析", "财务报告分析", "Financial Statement Analysis"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "财务建模",
+      "synonyms": ["Financial Modeling", "财务模型搭建", "财务预测模型", "估值建模"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "现金流分析",
+      "synonyms": ["Cash Flow Analysis", "现金流量分析", "现金流预测", "现金管理"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "盈利能力分析",
+      "synonyms": ["Profitability Analysis", "ROE分析", "利润率分析", "收益分析"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "杜邦分析",
+      "synonyms": ["DuPont Analysis", "杜邦分析法", "财务指标分解"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "偿债能力分析",
+      "synonyms": ["Solvency Analysis", "资产负债分析", "流动性分析", "债务分析"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "比率分析",
+      "synonyms": ["Ratio Analysis", "财务比率", "财务指标分析", "Ratio指标"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "运营资本管理",
+      "synonyms": ["Working Capital Management", "营运资金管理", "流动资金管理", "运营资本分析"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "预算分析",
+      "synonyms": ["Budget Analysis", "预算差异分析", "预算执行分析", "预算控制分析"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "业务盈利能力分析",
+      "synonyms": ["Segment Profitability", "BU财务分析", "事业部盈利分析", "业务单元分析"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "管理会计",
+      "synonyms": ["Management Accounting", "管理会计学", "内部会计", "成本会计"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "总账会计",
+      "synonyms": ["General Ledger Accounting", "总账核算", "总账管理", "GL会计"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "应收应付会计",
+      "synonyms": ["AP/AR Accounting", "应收账款会计", "应付账款会计", "往来账会计"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "固定资产会计",
+      "synonyms": ["Fixed Asset Accounting", "资产核算", "固定资产管理", "FA会计"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "存货核算",
+      "synonyms": ["Inventory Accounting", "库存会计", "存货管理", "成本核算"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "费用报销审核",
+      "synonyms": ["Expense Reimbursement", "报销审核", "费用审核", "差旅报销"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "出纳管理",
+      "synonyms": ["Cashier Management", "出纳工作", "现金管理", "银行对账", "资金收付"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "银行对账",
+      "synonyms": ["Bank Reconciliation", "银企对账", "银行余额调节表", "Bank Recon"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "账务处理",
+      "synonyms": ["Bookkeeping", "记账", "凭证录入", "会计分录", "账务核算"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "月末结账",
+      "synonyms": ["Month-end Closing", "期末结账", "月度结账", "关账", "Closing"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "合并报表",
+      "synonyms": ["Consolidation", "合并报表编制", "集团报表", "合并财务报表"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "预算管理",
+      "synonyms": ["Budget Management", "全面预算", "预算编制", "预算控制", "预算执行"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "标准成本法",
+      "synonyms": ["Standard Costing", "标准成本", "标准成本核算", "Standard Cost"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "作业成本法",
+      "synonyms": ["Activity-Based Costing", "ABC成本法", "作业成本核算", "ABC Costing"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "变动成本法",
+      "synonyms": ["Variable Costing", "变动成本核算", "边际成本法", "直接成本法"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "本量利分析",
+      "synonyms": ["CVP Analysis", "盈亏平衡分析", "保本分析", "成本销量利润分析"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "成本中心管理",
+      "synonyms": ["Cost Center Management", "成本中心核算", "责任成本", "部门成本"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "费用管控",
+      "synonyms": ["Cost Control", "费用控制", "成本节约", "降本增效", "费用优化"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "采购成本分析",
+      "synonyms": ["Procurement Cost Analysis", "采购分析", "供应商成本", "采购降本"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "项目成本核算",
+      "synonyms": ["Project Costing", "项目核算", "项目预算控制", "项目盈利分析"],
+      "subcategory": "成本控制"
+    },
+    {
+      "name": "税务申报",
+      "synonyms": ["Tax Filing", "纳税申报", "报税", "税务申报表", "Tax Return"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "增值税处理",
+      "synonyms": ["VAT Management", "增值税核算", "进项税", "销项税", "VAT申报"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "企业所得税",
+      "synonyms": ["CIT Management", "所得税汇算清缴", "企业所得税申报", "季度预缴"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "个人所得税",
+      "synonyms": ["IIT Management", "个税申报", "工资个税", "专项附加扣除", "个税筹划"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "进出口税务",
+      "synonyms": ["Customs Tax", "出口退税", "进口关税", "跨境税务", "海关税务"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "税务筹划",
+      "synonyms": ["Tax Planning", "税收筹划", "税务优化", "合理避税", "税务策略"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "转让定价",
+      "synonyms": ["Transfer Pricing", "关联交易定价", "TP文档", "转让定价分析"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "税务稽查应对",
+      "synonyms": ["Tax Audit Defense", "税务检查应对", "稽查配合", "税务争议"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "税收优惠政策",
+      "synonyms": ["Tax Incentives", "税收优惠", "税收减免", "高新技术企业认定", "研发费用加计扣除"],
+      "subcategory": "税务筹划"
+    },
+    {
+      "name": "内部审计",
+      "synonyms": ["Internal Audit", "内审", "内部稽核", "合规审计", "Operational Audit"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "外部审计",
+      "synonyms": ["External Audit", "外审", "年报审计", "法定审计", "财务审计"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "审计底稿编制",
+      "synonyms": ["Audit Working Papers", "底稿", "审计工作底稿", "Working Paper"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "风险导向审计",
+      "synonyms": ["Risk-based Auditing", "风险评估", "审计风险", "风险导向"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "实质性测试",
+      "synonyms": ["Substantive Testing", "实质性程序", "审计测试", "细节测试"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "控制测试",
+      "synonyms": ["Control Testing", "内控测试", "控制有效性测试", "内控评价"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "审计抽样",
+      "synonyms": ["Audit Sampling", "抽样审计", "统计抽样", "非统计抽样"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "IT审计",
+      "synonyms": ["IT Audit", "信息系统审计", "CAAT", "计算机辅助审计技术"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "合规审计",
+      "synonyms": ["Compliance Audit", "合规性审计", "法规遵循审计", "SOX合规"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "审计报告撰写",
+      "synonyms": ["Audit Report", "审计意见", "审计报告编制", "审计结论"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "法务会计",
+      "synonyms": ["Forensic Accounting", "司法会计", "舞弊审计", "调查会计"],
+      "subcategory": "审计实务"
+    },
+    {
+      "name": "Excel财务建模",
+      "synonyms": ["Excel Modeling", "Excel财务函数", "财务Excel", "电子表格建模"],
+      "subcategory": "财务分析"
+    },
+    {
+      "name": "财务软件操作",
+      "synonyms": ["ERP操作", "SAP财务模块", "用友", "金蝶", "Oracle财务"],
+      "subcategory": "会计核算"
+    },
+    {
+      "name": "财务共享中心",
+      "synonyms": ["FSSC", "共享中心", "财务共享", "SSC财务", "共享服务"],
+      "subcategory": "会计核算"
+    }
+  ]
+}

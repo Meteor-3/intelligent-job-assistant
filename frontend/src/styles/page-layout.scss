@@ -1,0 +1,264 @@
+@use './variables.scss' as *;
+
+// ===========================================
+// Page Layout System
+// Shared layout primitives for JobDetailView & MatchResultView
+// ===========================================
+
+// === Page Container ===
+.page-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 $space-lg;
+}
+
+// === Page Hero ===
+.page-hero {
+  display: flex;
+  gap: $space-xl;
+  padding: $space-2xl $space-xl;
+  border-radius: $radius-xl;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.04), rgba(249, 115, 22, 0.04));
+
+  @media (max-width: $breakpoint-md) {
+    flex-direction: column;
+    gap: $space-lg;
+    padding: $space-xl $space-lg;
+  }
+}
+
+.page-hero__content {
+  flex: 0 0 60%;
+}
+
+.page-hero__aside {
+  flex: 0 0 40%;
+
+  @media (max-width: $breakpoint-md) {
+    flex: 1 1 auto;
+  }
+}
+
+// === Layout with Sidebar ===
+.layout-with-sidebar {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: $space-xl;
+  align-items: start;
+
+  @media (max-width: $breakpoint-md) {
+    grid-template-columns: 1fr;
+    gap: $space-lg;
+  }
+}
+
+.layout-sidebar {
+  position: sticky;
+  top: calc(var(--header-height, 64px) + var(--space-lg));
+  align-self: start;
+
+  @media (max-width: $breakpoint-md) {
+    position: static;
+    top: auto;
+  }
+}
+
+.layout-main {
+  min-width: 0;
+}
+
+// === Diagnosis Grid ===
+.diagnosis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: $space-lg;
+}
+
+// === Diagnosis Card ===
+.diagnosis-card {
+  background: $color-white;
+  border-radius: $radius-lg;
+  padding: $space-lg;
+  box-shadow: $shadow-md;
+  border-left: 3px solid transparent;
+  transition: all $transition-normal;
+
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+.diagnosis-card--strong {
+  border-left-color: $color-success;
+}
+
+.diagnosis-card--weak {
+  border-left-color: $color-warning;
+
+  &[data-score-lt-70] {
+    border-left-color: $color-danger;
+  }
+}
+
+.diagnosis-card--neutral {
+  border-left-color: transparent;
+}
+
+// === Control Bar ===
+.control-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-sm;
+  padding: $space-sm $space-md;
+  background: rgba(0, 0, 0, 0.02);
+  border-radius: $radius-md;
+  max-height: calc(3 * #{$line-height-normal} * #{$font-size-base} + 2 * #{$space-sm});
+  overflow: hidden;
+}
+
+// === Action Bar ===
+.action-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-md;
+  padding: $space-md $space-lg;
+  background: $color-white;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
+}
+
+// ===========================================
+// New Layout Primitives (Task 1)
+// ===========================================
+
+// === Opportunity Banner ===
+// JobDetailView page-level banner
+.opportunity-banner {
+  background: linear-gradient(135deg, rgba($color-primary, 0.04), rgba($color-cta, 0.04));
+  padding: $space-2xl $space-xl;
+  border-radius: 0;
+  box-shadow: none;
+
+  @media (max-width: $breakpoint-md) {
+    padding: $space-xl $space-lg;
+  }
+}
+
+// === Result Summary Banner ===
+// MatchResultView page-level banner (shares gradient tokens, different layout)
+.result-summary-banner {
+  background: linear-gradient(135deg, rgba($color-primary, 0.04), rgba($color-cta, 0.04));
+  padding: $space-2xl $space-xl;
+  border-radius: 0;
+  box-shadow: none;
+
+  @media (max-width: $breakpoint-md) {
+    padding: $space-xl $space-lg;
+  }
+}
+
+// === Detail Section ===
+// Continuous content surface: transparent bg, bottom divider, no card feel
+.detail-section {
+  background: transparent;
+  border-bottom: 1px solid $color-border;
+  border-radius: 0;
+  box-shadow: none;
+  padding: $space-xl 0;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+// === Emphasis Panel ===
+// Notion-style callout: white bg, hairline border, slight radius, no shadow
+.emphasis-panel {
+  background: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  box-shadow: none;
+  padding: $space-lg;
+}
+
+// === Diagnosis Section ===
+// Left color bar marks strength/weakness; transparent bg; no radius/shadow
+.diagnosis-section {
+  background: transparent;
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+  padding: $space-lg;
+
+  &--strong {
+    border-left-color: $color-success;
+  }
+
+  &--weak {
+    border-left-color: $color-warning;
+    background: rgba($color-danger, 0.03);
+
+    &[data-score-lt-70] {
+      border-left-color: $color-danger;
+    }
+  }
+
+  &--neutral {
+    border-left-color: transparent;
+    background: transparent;
+  }
+}
+
+// === Metrics Strip ===
+// Inline metrics row with dot separators
+.metrics-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-xs;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+
+  > * {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  > * + *::before {
+    content: '·';
+    margin: 0 $space-sm;
+    color: $color-text-muted;
+  }
+}
+
+// === Sticky CTA Bar ===
+// Sticky bottom action bar; becomes static block on mobile
+.sticky-cta-bar {
+  background: $color-white;
+  border-top: 1px solid $color-border;
+  border-radius: 0;
+  box-shadow: none;
+  padding: $space-md $space-lg;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+
+  @media (max-width: $breakpoint-md) {
+    position: static;
+    bottom: auto;
+  }
+}
+
+// === Empty State Panel ===
+// Replacement for .card in error/loading/empty states
+.empty-state-panel {
+  background: rgba($color-text, 0.03);
+  border-radius: $radius-lg;
+  padding: $space-2xl;
+  text-align: center;
+  box-shadow: none;
+}

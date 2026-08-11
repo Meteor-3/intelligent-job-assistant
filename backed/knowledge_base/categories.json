@@ -1,0 +1,61 @@
+{
+  "version": "0.2.0",
+  "scope": "mvp",
+  "knowledge_base": {
+    "common_skills_file": "skills_common.json",
+    "common_skills_note": "Optional: common skills loaded and merged with category-specific skills"
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "name": "技术开发",
+      "description": "面向软件开发、测试、数据开发等技术类岗位。",
+      "subcategories": [
+        "前端开发",
+        "后端开发",
+        "全栈开发",
+        "测试开发",
+        "数据开发"
+      ],
+      "knowledge_base": {
+        "skills_file": "skills_technology.json",
+        "skills_count": 57,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "id": "finance",
+      "name": "财务会计",
+      "description": "面向财务分析、会计核算、税务和审计相关岗位。",
+      "subcategories": [
+        "财务分析",
+        "会计核算",
+        "税务筹划",
+        "审计实务",
+        "成本控制"
+      ],
+      "knowledge_base": {
+        "skills_file": "skills_finance.json",
+        "skills_count": 53,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "id": "sales",
+      "name": "市场销售",
+      "description": "面向市场策划、品牌推广、渠道拓展和销售支持岗位。",
+      "subcategories": [
+        "市场调研",
+        "品牌推广",
+        "活动策划",
+        "渠道拓展",
+        "客户运营"
+      ],
+      "knowledge_base": {
+        "skills_file": "skills_sales.json",
+        "skills_count": 52,
+        "version": "0.1.0"
+      }
+    }
+  ]
+}

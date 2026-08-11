@@ -1,0 +1,77 @@
+[
+  {
+    "id": "finance-financial-analyst",
+    "category": "finance",
+    "title": "财务分析师",
+    "description": "负责财务数据分析、预算管理和经营分析报告",
+    "required_skills": ["财务分析", "Excel", "财务建模", "预算管理", "数据分析", "PowerPoint", "Python"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "编制月度/季度财务分析报告",
+      "参与年度预算编制和预测",
+      "对经营数据进行多维度分析",
+      "支持管理层决策所需的数据分析",
+      "优化财务分析模型和报表体系"
+    ]
+  },
+  {
+    "id": "finance-accountant",
+    "category": "finance",
+    "title": "会计",
+    "description": "负责日常账务处理、财务报表编制和账期管理",
+    "required_skills": ["账务处理", "财务报表", "会计准则", "用友", "金蝶", "Excel", "发票管理"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "typical_responsibilities": [
+      "处理日常凭证录入和账务核算",
+      "编制资产负债表、利润表等报表",
+      "管理应收应付账款和票据",
+      "配合税务申报和审计工作",
+      "维护会计档案和财务档案"
+    ]
+  },
+  {
+    "id": "finance-tax-specialist",
+    "category": "finance",
+    "title": "税务专员",
+    "description": "负责税务申报、税务筹划和税务合规管理",
+    "required_skills": ["税务申报", "增值税", "企业所得税", "个人所得税", "税务筹划", "电子税务局", "税法"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "按时完成各类税种的申报工作",
+      "处理税务局日常对接事务",
+      "参与税务筹划方案设计",
+      "跟踪税收政策变化并评估影响",
+      "协助应对税务稽查和审计"
+    ]
+  },
+  {
+    "id": "finance-auditor",
+    "category": "finance",
+    "title": "审计专员",
+    "description": "负责内部审计、财务合规检查和风险评估",
+    "required_skills": ["内部审计", "财务审计", "风险评估", "审计底稿", "CPA", "数据分析", "Excel"],
+    "experience_range": { "min_years": 2, "max_years": 6 },
+    "typical_responsibilities": [
+      "制定年度审计计划和审计方案",
+      "执行财务审计和内控审计项目",
+      "编写审计报告和整改建议",
+      "跟踪审计发现问题的整改情况",
+      "参与舞弊调查和专项审计"
+    ]
+  },
+  {
+    "id": "finance-cost-controller",
+    "category": "finance",
+    "title": "成本控制专员",
+    "description": "负责成本核算、成本分析和成本管控体系建设",
+    "required_skills": ["成本核算", "成本分析", "ERP", "标准成本", "差异分析", "Excel", "生产成本"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "负责产品成本核算和成本报表",
+      "分析成本差异并提出改善建议",
+      "参与定价决策的成本数据支持",
+      "建立和优化成本管控体系",
+      "配合年度预算中的成本目标分解"
+    ]
+  }
+]

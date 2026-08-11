@@ -1,0 +1,238 @@
+@use "sass:color";
+
+// ===========================================
+// Global Styles
+// Project: 智能求职辅助
+// Style: Glassmorphism
+// ===========================================
+
+@use './variables.scss' as *;
+@use './page-layout.scss' as *;
+
+// === CSS Reset ===
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  
+  @media (prefers-reduced-motion: reduce) {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: $font-family;
+  font-size: $font-size-base;
+  line-height: $line-height-normal;
+  color: $color-text;
+  background-color: $color-background;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// === Root CSS Variables ===
+:root {
+  // Colors
+  --color-primary: #{$color-primary};
+  --color-secondary: #{$color-secondary};
+  --color-cta: #{$color-cta};
+  --color-background: #{$color-background};
+  --color-text: #{$color-text};
+  --color-text-muted: #{$color-text-muted};
+  --color-border: #{$color-border};
+  
+  // Spacing
+  --space-xs: #{$space-xs};
+  --space-sm: #{$space-sm};
+  --space-md: #{$space-md};
+  --space-lg: #{$space-lg};
+  --space-xl: #{$space-xl};
+  --space-2xl: #{$space-2xl};
+  --space-3xl: #{$space-3xl};
+  
+  // Shadows
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  
+  // Layout
+  --sidebar-width: #{$sidebar-width};
+  --sidebar-collapsed-width: #{$sidebar-collapsed-width};
+  --header-height: #{$header-height};
+  --footer-height: #{$footer-height};
+}
+
+// === Typography ===
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  color: $color-text;
+}
+
+h1 { font-size: $font-size-4xl; }
+h2 { font-size: $font-size-3xl; }
+h3 { font-size: $font-size-2xl; }
+h4 { font-size: $font-size-xl; }
+h5 { font-size: $font-size-lg; }
+h6 { font-size: $font-size-base; }
+
+p {
+  margin-bottom: $space-md;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+  transition: color $transition-fast;
+  
+  &:hover {
+    color: $color-secondary;
+  }
+}
+
+// === Utility Classes ===
+.cursor-pointer {
+  cursor: pointer;
+}
+
+// === Glassmorphism Components ===
+.glass-card {
+  background: $glass-background;
+  backdrop-filter: blur($glass-blur);
+  -webkit-backdrop-filter: blur($glass-blur);
+  border: 1px solid $glass-border;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
+  transition: all $transition-normal;
+  
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+.glass-navbar {
+  background: $glass-background;
+  backdrop-filter: blur($glass-blur);
+  -webkit-backdrop-filter: blur($glass-blur);
+  border-bottom: 1px solid $glass-border;
+}
+
+// === Button Styles ===
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  border-radius: $radius-md;
+  border: none;
+  cursor: pointer;
+  transition: all $transition-normal;
+  
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.btn-primary {
+  background: $color-cta;
+  color: $color-white;
+  
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.btn-secondary {
+  background: transparent;
+  color: $color-primary;
+  border: 2px solid $color-primary;
+  
+  &:hover {
+    background: rgba($color-primary, 0.05);
+  }
+}
+
+// === Card Styles ===
+.card {
+  background: $color-background;
+  border-radius: $radius-lg;
+  padding: $space-lg;
+  box-shadow: $shadow-md;
+  transition: all $transition-normal;
+  cursor: pointer;
+  
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+// === Input Styles ===
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: $font-size-base;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  transition: border-color $transition-normal, box-shadow $transition-normal;
+  
+  &:focus {
+    border-color: $color-primary;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba($color-primary, 0.2);
+  }
+}
+
+// === Responsive Utilities ===
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 $space-md;
+  
+  @media (min-width: $breakpoint-lg) {
+    padding: 0 $space-lg;
+  }
+}
+
+// === Scrollbar Styling ===
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $color-background;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $color-text-muted;
+  border-radius: $radius-full;
+  
+  &:hover {
+    background: $color-text;
+  }
+}
+
+// === Element Plus Theme Overrides ===
+.el-button--primary {
+  --el-button-bg-color: #{$color-cta};
+  --el-button-border-color: #{$color-cta};
+  --el-button-hover-bg-color: #{color.adjust($color-cta, $lightness: -5%)};
+  --el-button-hover-border-color: #{color.adjust($color-cta, $lightness: -5%)};
+}
+
+.el-menu {
+  border-right: none !important;
+}

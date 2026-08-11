@@ -1,0 +1,77 @@
+[
+  {
+    "id": "sales-marketing-specialist",
+    "category": "sales",
+    "title": "市场专员",
+    "description": "负责市场推广活动策划执行和市场数据分析",
+    "required_skills": ["市场分析", "数据分析", "内容营销", "SEO", "SEM", "新媒体运营", "Excel"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "typical_responsibilities": [
+      "策划和执行线上线下市场推广活动",
+      "管理官网、微信、微博等渠道内容",
+      "分析市场数据并输出营销报告",
+      "协助品牌建设和竞品分析",
+      "配合销售团队完成线索转化"
+    ]
+  },
+  {
+    "id": "sales-brand-manager",
+    "category": "sales",
+    "title": "品牌经理",
+    "description": "负责品牌战略规划、品牌传播和品牌资产管理",
+    "required_skills": ["品牌策略", "市场调研", "创意策划", "媒体投放", "公关传播", "预算管理", "数据分析"],
+    "experience_range": { "min_years": 3, "max_years": 8 },
+    "typical_responsibilities": [
+      "制定年度品牌战略和传播计划",
+      "管理品牌 VI 和视觉规范",
+      "负责媒体投放策略和效果评估",
+      "协调内外部资源推进品牌项目",
+      "跟踪品牌健康度指标并优化"
+    ]
+  },
+  {
+    "id": "sales-event-planner",
+    "category": "sales",
+    "title": "活动策划专员",
+    "description": "负责营销活动、展会及客户活动的策划与执行",
+    "required_skills": ["活动策划", "项目管理", "供应商管理", "预算控制", "现场执行", "PPT", "沟通协调"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "typical_responsibilities": [
+      "策划并执行各类营销活动和展会",
+      "管理活动供应商和外部合作伙伴",
+      "控制活动预算和现场执行质量",
+      "编写活动方案和复盘总结报告",
+      "维护活动资源库和供应商数据库"
+    ]
+  },
+  {
+    "id": "sales-channel-manager",
+    "category": "sales",
+    "title": "渠道经理",
+    "description": "负责渠道合作伙伴开发、维护和渠道销售目标达成",
+    "required_skills": ["渠道开发", "渠道管理", "销售谈判", "合作伙伴管理", "市场分析", "CRM", "数据分析"],
+    "experience_range": { "min_years": 2, "max_years": 6 },
+    "typical_responsibilities": [
+      "开发和维护经销商/代理商渠道网络",
+      "制定渠道销售政策和激励方案",
+      "完成区域渠道销售目标",
+      "提升渠道伙伴的销售能力和满意度",
+      "分析渠道数据并调整渠道策略"
+    ]
+  },
+  {
+    "id": "sales-customer-success",
+    "category": "sales",
+    "title": "客户运营专员",
+    "description": "负责存量客户维护、复购促进和客户满意度提升",
+    "required_skills": ["客户管理", "CRM", "客户沟通", "数据分析", "用户运营", "留存策略", "Excel"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "typical_responsibilities": [
+      "维护和深耕存量客户关系",
+      "分析客户行为数据，制定留存策略",
+      "推动客户续费和交叉销售",
+      "收集客户反馈并反哺产品改进",
+      "建立客户分层体系和运营 SOP"
+    ]
+  }
+]

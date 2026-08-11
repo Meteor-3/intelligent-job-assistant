@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "JobTemplate",
+  "description": "工作模板 JSON schema，用于 jsonschema 验证",
+  "type": "object",
+  "required": ["id", "category", "title", "required_skills", "experience_range"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "模板唯一 ID，格式: {category}-{slug}",
+      "pattern": "^(technology|finance|sales)-[a-z0-9-]+$"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["technology", "finance", "sales"],
+      "description": "岗位簇"
+    },
+    "title": {
+      "type": "string",
+      "description": "岗位名称（中文）"
+    },
+    "description": {
+      "type": "string",
+      "description": "岗位简要描述"
+    },
+    "company": {
+      "type": "string",
+      "description": "公司名称（可选）"
+    },
+    "required_skills": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "核心技能关键词列表，用于 JD 匹配预填"
+    },
+    "preferred_skills": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "优先技能列表（可选）"
+    },
+    "experience_range": {
+      "type": "object",
+      "required": ["min_years", "max_years"],
+      "properties": {
+        "min_years": { "type": "integer", "minimum": 0 },
+        "max_years": { "type": "integer", "minimum": 0 }
+      },
+      "description": "推荐经验范围（年）"
+    },
+    "education_level": {
+      "type": "string",
+      "enum": ["high_school", "associate", "bachelor", "master", "phd", "any"],
+      "description": "学历要求（可选）"
+    },
+    "salary_min": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "最低月薪（可选）"
+    },
+    "salary_max": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "最高月薪（可选）"
+    },
+    "location": {
+      "type": "string",
+      "description": "工作地点（可选）"
+    },
+    "typical_responsibilities": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "典型工作职责描述列表（可选，用于 JD 模板生成）"
+    },
+    "source_name": {
+      "type": "string",
+      "description": "来源名称（可选）"
+    },
+    "source_url": {
+      "type": "string",
+      "description": "来源链接（可选）"
+    },
+    "is_realistic": {
+      "type": "boolean",
+      "description": "是否为真实感样本（可选）"
+    }
+  },
+  "additionalProperties": false
+}

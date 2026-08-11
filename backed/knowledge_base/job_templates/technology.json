@@ -1,0 +1,77 @@
+[
+  {
+    "id": "technology-frontend-engineer",
+    "category": "technology",
+    "title": "前端工程师",
+    "description": "负责 Web 应用的界面开发与交互实现",
+    "required_skills": ["Vue", "React", "JavaScript", "TypeScript", "CSS", "HTML", "Webpack", "Vite"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "根据设计稿实现高还原度的 Web 页面",
+      "负责前端组件库的开发与维护",
+      "优化页面性能和用户体验",
+      "与后端协作完成接口联调",
+      "参与技术方案评审和代码 Review"
+    ]
+  },
+  {
+    "id": "technology-backend-engineer",
+    "category": "technology",
+    "title": "后端工程师",
+    "description": "负责服务端业务逻辑开发和 API 设计",
+    "required_skills": ["Python", "Java", "Go", "FastAPI", "Spring Boot", "MySQL", "Redis", "Docker"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "设计并实现 RESTful API 接口",
+      "负责数据库设计和优化",
+      "保障系统高可用和性能",
+      "参与微服务架构设计",
+      "编写单元测试和接口测试"
+    ]
+  },
+  {
+    "id": "technology-fullstack-engineer",
+    "category": "technology",
+    "title": "全栈工程师",
+    "description": "同时负责前后端开发，独立完成完整功能模块",
+    "required_skills": ["Vue", "React", "Node.js", "Python", "MySQL", "Redis", "Docker", "Git"],
+    "experience_range": { "min_years": 2, "max_years": 6 },
+    "typical_responsibilities": [
+      "独立负责产品功能的前后端开发",
+      "设计数据库表结构和接口文档",
+      "参与产品需求分析和技术选型",
+      "处理线上问题排查和修复",
+      "推动工程规范和 DevOps 实践"
+    ]
+  },
+  {
+    "id": "technology-data-engineer",
+    "category": "technology",
+    "title": "数据工程师",
+    "description": "负责数据管道建设、数据仓库开发和数据质量治理",
+    "required_skills": ["Python", "SQL", "Spark", "Hive", "Flink", "Airflow", "Kafka", "数据建模"],
+    "experience_range": { "min_years": 1, "max_years": 5 },
+    "typical_responsibilities": [
+      "设计和维护 ETL/ELT 数据管道",
+      "建设和优化数据仓库分层架构",
+      "制定数据质量监控规则",
+      "支持业务侧的数据需求分析",
+      "优化大数据任务性能"
+    ]
+  },
+  {
+    "id": "technology-qa-engineer",
+    "category": "technology",
+    "title": "测试工程师",
+    "description": "负责软件测试策略制定、用例编写和自动化测试开发",
+    "required_skills": ["Python", "Selenium", "Pytest", "接口测试", "性能测试", "测试用例设计", "Jira"],
+    "experience_range": { "min_years": 1, "max_years": 4 },
+    "typical_responsibilities": [
+      "制定测试计划和测试用例",
+      "开发和维护自动化测试脚本",
+      "执行功能、回归、性能测试",
+      "输出测试报告和缺陷分析",
+      "推动研发团队质量意识提升"
+    ]
+  }
+]

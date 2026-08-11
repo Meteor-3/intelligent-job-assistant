@@ -1,0 +1,292 @@
+{
+  "version": "0.1.0",
+  "category": "technology",
+  "total_skills": 57,
+  "skills": [
+    {
+      "name": "JavaScript",
+      "synonyms": ["JS", "ECMAScript", "ES6", "ES2015+"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "TypeScript",
+      "synonyms": ["TS", "Typed JavaScript"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "React",
+      "synonyms": ["React.js", "ReactJS", "React Library"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "Vue.js",
+      "synonyms": ["Vue", "VueJS", "Vue 3", "Vue 2"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "Angular",
+      "synonyms": ["AngularJS", "Angular 2+", "Ng"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "HTML",
+      "synonyms": ["HTML5", "超文本标记语言", "Semantic HTML"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "CSS",
+      "synonyms": ["CSS3", "层叠样式表", "Sass", "Less", "SCSS"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "Webpack",
+      "synonyms": ["模块打包器", "Module Bundler"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "Vite",
+      "synonyms": ["Vite.js", "Vite Build Tool"],
+      "subcategory": "前端开发"
+    },
+    {
+      "name": "Node.js",
+      "synonyms": ["Node", "NodeJS", "服务端JavaScript"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Python",
+      "synonyms": ["Py", "Python 3", "Python Programming"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Java",
+      "synonyms": ["Java编程", "Java开发", "JDK"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Go",
+      "synonyms": ["Golang", "Go语言", "Go Programming"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Spring Boot",
+      "synonyms": ["Spring", "Spring Framework", "SpringMVC"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Django",
+      "synonyms": ["Django Framework", "Python Django"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Flask",
+      "synonyms": ["Flask Framework", "Python Flask"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "FastAPI",
+      "synonyms": ["Fast API", "Python FastAPI"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Express.js",
+      "synonyms": ["Express", "Express Framework", "Node.js Express"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Nginx",
+      "synonyms": ["Web服务器", "反向代理", "Load Balancer"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Redis",
+      "synonyms": ["缓存", "Cache", "NoSQL缓存"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "MySQL",
+      "synonyms": ["SQL", "关系型数据库", "MySQL Database"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "PostgreSQL",
+      "synonyms": ["Postgres", "PG", "PostgreSQL Database"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "MongoDB",
+      "synonyms": ["Mongo", "文档数据库", "NoSQL数据库"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "Docker",
+      "synonyms": ["容器化", "Container", "Docker容器"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "Kubernetes",
+      "synonyms": ["K8s", "容器编排", "Container Orchestration"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "Git",
+      "synonyms": ["版本控制", "Git版本控制", "GitHub", "GitLab"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "Linux",
+      "synonyms": ["Linux系统", "Unix", "Shell脚本"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "RESTful API",
+      "synonyms": ["REST API", "RESTful接口", "RESTful设计"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "GraphQL",
+      "synonyms": ["GraphQL API", "Graph Query Language"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "gRPC",
+      "synonyms": ["RPC", "远程过程调用", "Google RPC"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "CI/CD",
+      "synonyms": ["持续集成", "持续部署", "DevOps", "Jenkins", "GitLab CI"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "Selenium",
+      "synonyms": ["Web自动化测试", "浏览器自动化", "Selenium WebDriver"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "JUnit",
+      "synonyms": ["Java单元测试", "单元测试框架", "Java Testing"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "pytest",
+      "synonyms": ["Python测试", "PyTest", "Python Unit Testing"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "Jest",
+      "synonyms": ["JavaScript测试", "JS Testing", "React Testing"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "Cypress",
+      "synonyms": ["端到端测试", "E2E Testing", "Cypress Testing"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "单元测试",
+      "synonyms": ["Unit Testing", "模块测试", "白盒测试"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "集成测试",
+      "synonyms": ["Integration Testing", "接口测试", "API测试"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "性能测试",
+      "synonyms": ["Performance Testing", "Load Testing", "压力测试", "JMeter"],
+      "subcategory": "测试开发"
+    },
+    {
+      "name": "SQL",
+      "synonyms": ["结构化查询语言", "SQL查询", "Database SQL"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "ETL",
+      "synonyms": ["数据抽取转换加载", "Extract Transform Load", "数据集成"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Hadoop",
+      "synonyms": ["大数据", "Hadoop生态", "HDFS", "MapReduce"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Spark",
+      "synonyms": ["Apache Spark", "Spark SQL", "Spark Streaming", "大数据处理"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Kafka",
+      "synonyms": ["Apache Kafka", "消息队列", "流处理", "MQ"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Flink",
+      "synonyms": ["Apache Flink", "实时计算", "流式计算", "实时数据处理"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "数据仓库",
+      "synonyms": ["Data Warehouse", "数仓", "DW", "Hive"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "数据建模",
+      "synonyms": ["Data Modeling", "维度建模", "数仓建模", "Data Model"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Python数据分析",
+      "synonyms": ["Pandas", "NumPy", "数据分析", "Data Analysis"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "机器学习",
+      "synonyms": ["Machine Learning", "ML", "Scikit-learn", "TensorFlow"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "Elasticsearch",
+      "synonyms": ["ES", "搜索引擎", "搜索服务", "Elastic Search"],
+      "subcategory": "数据开发"
+    },
+    {
+      "name": "微服务",
+      "synonyms": ["Microservices", "分布式服务", "Service Mesh", "微服务架构"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "消息队列",
+      "synonyms": ["Message Queue", "MQ", "RabbitMQ", "RocketMQ"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "OAuth",
+      "synonyms": ["认证授权", "JWT", "SSO", "身份验证", "Authentication"],
+      "subcategory": "后端开发"
+    },
+    {
+      "name": "设计模式",
+      "synonyms": ["Design Patterns", "面向对象设计", "OOD", "架构模式"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "敏捷开发",
+      "synonyms": ["Agile", "Scrum", "迭代开发", "Sprint"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "AWS",
+      "synonyms": ["Amazon Web Services", "云计算", "云服务器", "EC2", "S3"],
+      "subcategory": "全栈开发"
+    },
+    {
+      "name": "阿里云",
+      "synonyms": ["Alibaba Cloud", "阿里云ECS", "阿里云RDS", "国内云服务"],
+      "subcategory": "全栈开发"
+    }
+  ]
+}

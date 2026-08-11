@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "category": "common",
+  "category_name": "通用技能",
+  "description": "适用于所有工作角色的跨类别软技能",
+  "total_skills": 15,
+  "skills": [
+    {"name": "沟通能力", "synonyms": ["沟通", "表达", "交流", "沟通表达"], "subcategory": "软技能"},
+    {"name": "团队合作", "synonyms": ["协作", "团队精神", "团队协作", "合作"], "subcategory": "软技能"},
+    {"name": "问题解决", "synonyms": ["解决问题", "分析问题", "问题分析"], "subcategory": "软技能"},
+    {"name": "领导力", "synonyms": ["领导", "管理能力", "带队", "团队管理"], "subcategory": "软技能"},
+    {"name": "项目管理", "synonyms": ["项目协调", "进度管理", "项目推进"], "subcategory": "通用技能"},
+    {"name": "时间管理", "synonyms": ["时间规划", "效率管理", "优先级管理"], "subcategory": "通用技能"},
+    {"name": "学习能力", "synonyms": ["学习", "适应能力", "快速学习", "自学"], "subcategory": "软技能"},
+    {"name": "责任心", "synonyms": ["负责", "担当", "责任感"], "subcategory": "软技能"},
+    {"name": "抗压能力", "synonyms": ["压力管理", "抗压", "抗压性"], "subcategory": "软技能"},
+    {"name": "创新思维", "synonyms": ["创新", "创造力", "创新能力"], "subcategory": "软技能"},
+    {"name": "数据分析", "synonyms": ["数据分析", "数据思维", "数据处理"], "subcategory": "通用技能"},
+    {"name": "PPT制作", "synonyms": ["PPT", "演示文稿", "幻灯片制作"], "subcategory": "通用技能"},
+    {"name": "Excel技能", "synonyms": ["Excel", "表格处理", "电子表格"], "subcategory": "通用技能"},
+    {"name": "英语能力", "synonyms": ["英语", "外语", "英文", "英语沟通"], "subcategory": "语言技能"},
+    {"name": "文档写作", "synonyms": ["文档", "写作能力", "报告写作", "文案"], "subcategory": "通用技能"}
+  ]
+}
